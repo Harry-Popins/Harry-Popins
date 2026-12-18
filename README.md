@@ -41,9 +41,6 @@
   <img src="https://trophy.ryglcloud.net/?username=Harry-Popins&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Harry's GitHub Trophies" />
 </p>
 <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Harry-Popins&theme=tokyonight&radius=10" alt="Harry-Popins's Activity Graph" />
-</p>
-<p align="center">
   <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
 </p>
 
@@ -63,9 +60,6 @@
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
 
 </p>
-
-![Top language](https://stats.pphat.top/languages?username=Harry-Popins)
-<br/>
 
 ## 🔗 Connect with Me
 <p align="center">
